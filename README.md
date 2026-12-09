@@ -14,15 +14,15 @@ x install voice-pro
 
 ## Code insight
 
-Total: **40,637** lines of code across **270** files in the top 5 languages.
+Total: **41,433** lines of code across **275** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 35,670 | 2,392 | 6,568 | 233 |
-| Json | 1,627 | 0 | 11 | 17 |
+| Python | 36,277 | 2,416 | 6,658 | 238 |
+| Json | 1,731 | 0 | 11 | 17 |
 | Css | 1,318 | 36 | 269 | 11 |
 | JavaScript | 433 | 73 | 97 | 5 |
-| Batch | 394 | 76 | 102 | 4 |
+| Batch | 430 | 82 | 104 | 4 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **40,637** lines of code across **270** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.1.0` (2026-12-08)
-- **Last commit**: 2026-12-08
+- **Latest**: `v4.1.1` (2026-12-09)
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 13,514 · **Forks**: 1,929 · **Open issues**: 66 · **Contributors**: 4
+- **Stars**: 13,520 · **Forks**: 1,930 · **Open issues**: 66 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 15 · **Closed issues**: 26 · **Open issues**: 40 · **Commits**: 132
+- **Releases**: 13 · **Merged PRs**: 0 · **Open PRs**: 15 · **Closed issues**: 26 · **Open issues**: 40 · **Commits**: 147
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-09 | 1 | 0 | 0 | 0 | 3 | 5 |
-| 90d | 2026-09-09 | 1 | 0 | 0 | 0 | 3 | 5 |
-| last180d | 2026-06-11 | 2 | 0 | 7 | 0 | 4 | 18 |
-| 360d | 2025-12-13 | 2 | 0 | 13 | 2 | 18 | 18 |
-| last720d | 2024-12-18 | 12 | 0 | 15 | 6 | 32 | 66 |
+| 30d | 2026-11-09 | 2 | 0 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-10 | 2 | 0 | 0 | 0 | 3 | 20 |
+| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 3 | 20 |
+| last180d | 2026-06-12 | 3 | 0 | 7 | 0 | 4 | 33 |
+| 360d | 2025-12-14 | 3 | 0 | 13 | 2 | 18 | 33 |
+| last720d | 2024-12-19 | 13 | 0 | 15 | 6 | 32 | 81 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for voice-pro lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:49:12Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:26:13Z._
