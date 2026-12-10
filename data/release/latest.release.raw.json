@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/474551468",
-  "assets_url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/474551468/assets",
-  "upload_url": "https://uploads.github.com/repos/abus-aikorea/voice-pro/releases/474551468/assets{?name,label}",
-  "html_url": "https://github.com/abus-aikorea/voice-pro/releases/tag/v4.1.1",
-  "id": 474551468,
+  "url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/476794053",
+  "assets_url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/476794053/assets",
+  "upload_url": "https://uploads.github.com/repos/abus-aikorea/voice-pro/releases/476794053/assets{?name,label}",
+  "html_url": "https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.1",
+  "id": 476794053,
   "author": {
     "login": "abus-aikorea",
     "id": 161691694,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOMce-kc4cSRSs",
-  "tag_name": "v4.1.1",
+  "node_id": "RE_kwDOMce-kc4ca0zF",
+  "tag_name": "v4.2.1",
   "target_commitish": "main",
-  "name": "v4.1.1",
+  "name": "v4.2.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-09T01:17:16Z",
-  "updated_at": "2026-12-09T01:22:26Z",
-  "published_at": "2026-12-09T01:22:26Z",
+  "created_at": "2026-12-10T14:24:52Z",
+  "updated_at": "2026-12-10T14:26:23Z",
+  "published_at": "2026-12-10T14:26:23Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/tarball/v4.1.1",
-  "zipball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/zipball/v4.1.1",
-  "body": "A hotfix release for **Windows installation** and **free translation on blocked networks**.\r\n\r\n## 🌍 Free translation works again on blocked networks\r\n\r\n- On networks where Google blocks free translation (429 / CAPTCHA, e.g. corporate networks), translation works again. Voice-Pro now uses the endpoint the translate.google.com web page itself calls, sending up to 50 subtitle lines per request, so a 120-line subtitle takes a few seconds.\r\n- No API key or extra setup is needed. If that endpoint ever fails, Voice-Pro falls back to the previous method automatically.\r\n\r\n## 🛠️ Fixes\r\n\r\n- **`start.bat` no longer stops with a false \"installer_files is not writable by the current user\" error.** The folder write check added in v4.1.0 misread a leftover error code and failed on almost every install path. It now checks whether the test file was actually created.\r\n- **Free (Google) translation now stops within seconds when Google blocks your network**, instead of retrying every line for up to ~30 minutes, and tells you how to proceed: try again later or from another network, or set up Azure Translator in `.env` (free tier: 2 million characters per month).\r\n\r\n## 🌐 More reliable installation on restricted / corporate networks\r\n\r\n- Large package downloads that failed with \"connection reset\" no longer abort the install:\r\n  - fewer parallel downloads (4), longer timeout (300s) and more retries (10) by default. Values you set yourself (`UV_CONCURRENT_DOWNLOADS`, `UV_HTTP_TIMEOUT`, `UV_HTTP_RETRIES`) are kept.\r\n  - if the install still fails, it automatically retries up to 3 times. Packages already downloaded stay in the cache, so running `start.bat` again resumes instead of starting over.\r\n- **`bitsandbytes` is no longer installed.** It is only needed to train F5-TTS with the 8-bit optimizer, not to use Voice-Pro, and its 55MB+ download often failed on corporate networks.\r\n\r\n## 📀 Upgrade\r\n\r\n- **From v4.1.0**: `git pull` (or download **Source code (zip)** below), then run `start.bat` or `update.bat` (`.sh` on Mac/Linux). If v4.1.0 stopped with the \"not writable\" error, there is no need to delete `installer_files`.\r\n- **From v4.0 or earlier**: see the [v4.1.0 release notes](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.1.0) first.\r\n\r\n**Full Changelog**: https://github.com/abus-aikorea/voice-pro/compare/v4.1.0...v4.1.1"
+  "tarball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/tarball/v4.2.1",
+  "zipball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/zipball/v4.2.1",
+  "body": "# Voice-Pro v4.2.1\r\n\r\nA small update to the **VoxCPM2** screens (Speech Generation and Dubbing Studio): each mode now shows only the inputs it uses.\r\n\r\n## 🎤 VoxCPM2\r\n\r\n- **Voice Design** hides the reference voice inputs (sample voice, reference audio, transcript, photo). The style field becomes the required voice description.\r\n- **Clone + Transcript** hides the style field, which this mode does not use.\r\n  - Fixed: the style text was still added in this mode and could affect the speech. It is now left out, as in the official VoxCPM demo.\r\n- Picking a sample voice that has a transcript switches to **Clone + Transcript**, which sounds closest to the reference voice. Clearing the reference audio switches back to **Clone**.\r\n- CFG and inference steps are now in a collapsed **Advanced Settings** section. The defaults (2.0 / 10) suit most uses.\r\n\r\n## 📀 Upgrade\r\n\r\n- `git pull` (or download **Source code (zip)** below), then run `start.bat` or `update.bat` (`.sh` on Mac/Linux).\r\n- **From v4.1.x or earlier**: see the [v4.2.0 release notes](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.0) as well.\r\n\r\n**Full Changelog**: https://github.com/abus-aikorea/voice-pro/compare/v4.2.0...v4.2.1\r\n"
 }
