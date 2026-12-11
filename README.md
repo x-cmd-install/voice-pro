@@ -37,7 +37,7 @@ Total: **41,514** lines of code across **275** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,530 · **Forks**: 1,931 · **Open issues**: 66 · **Contributors**: 4
+- **Stars**: 13,531 · **Forks**: 1,931 · **Open issues**: 66 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **41,514** lines of code across **275** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 4 | 0 | 0 | 0 | 0 | 23 |
-| last60d | 2026-10-11 | 4 | 0 | 0 | 0 | 3 | 23 |
-| 90d | 2026-09-11 | 4 | 0 | 0 | 0 | 3 | 23 |
-| last180d | 2026-06-13 | 5 | 0 | 7 | 0 | 4 | 36 |
-| 360d | 2025-12-15 | 5 | 0 | 13 | 2 | 18 | 36 |
-| last720d | 2024-12-20 | 15 | 0 | 15 | 5 | 32 | 84 |
+| 30d | 2026-11-11 | 4 | 0 | 0 | 0 | 0 | 23 |
+| last60d | 2026-10-12 | 4 | 0 | 0 | 0 | 3 | 23 |
+| 90d | 2026-09-12 | 4 | 0 | 0 | 0 | 3 | 23 |
+| last180d | 2026-06-14 | 5 | 0 | 7 | 0 | 3 | 36 |
+| 360d | 2025-12-16 | 5 | 0 | 13 | 2 | 18 | 36 |
+| last720d | 2024-12-21 | 15 | 0 | 15 | 5 | 32 | 84 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for voice-pro lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:23:31Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:59:07Z._
