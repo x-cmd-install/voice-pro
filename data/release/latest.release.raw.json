@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/476794053",
-  "assets_url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/476794053/assets",
-  "upload_url": "https://uploads.github.com/repos/abus-aikorea/voice-pro/releases/476794053/assets{?name,label}",
-  "html_url": "https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.1",
-  "id": 476794053,
+  "url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/501658597",
+  "assets_url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/501658597/assets",
+  "upload_url": "https://uploads.github.com/repos/abus-aikorea/voice-pro/releases/501658597/assets{?name,label}",
+  "html_url": "https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.2",
+  "id": 501658597,
   "author": {
     "login": "abus-aikorea",
     "id": 161691694,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOMce-kc4ca0zF",
-  "tag_name": "v4.2.1",
+  "node_id": "RE_kwDOMce-kc4d5rPl",
+  "tag_name": "v4.2.2",
   "target_commitish": "main",
-  "name": "v4.2.1",
+  "name": "v4.2.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-10T14:24:52Z",
-  "updated_at": "2026-12-10T14:26:23Z",
-  "published_at": "2026-12-10T14:26:23Z",
+  "created_at": "2026-12-29T00:18:17Z",
+  "updated_at": "2026-12-29T00:21:05Z",
+  "published_at": "2026-12-29T00:21:05Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/tarball/v4.2.1",
-  "zipball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/zipball/v4.2.1",
-  "body": "# Voice-Pro v4.2.1\r\n\r\nA small update to the **VoxCPM2** screens (Speech Generation and Dubbing Studio): each mode now shows only the inputs it uses.\r\n\r\n## 🎤 VoxCPM2\r\n\r\n- **Voice Design** hides the reference voice inputs (sample voice, reference audio, transcript, photo). The style field becomes the required voice description.\r\n- **Clone + Transcript** hides the style field, which this mode does not use.\r\n  - Fixed: the style text was still added in this mode and could affect the speech. It is now left out, as in the official VoxCPM demo.\r\n- Picking a sample voice that has a transcript switches to **Clone + Transcript**, which sounds closest to the reference voice. Clearing the reference audio switches back to **Clone**.\r\n- CFG and inference steps are now in a collapsed **Advanced Settings** section. The defaults (2.0 / 10) suit most uses.\r\n\r\n## 📀 Upgrade\r\n\r\n- `git pull` (or download **Source code (zip)** below), then run `start.bat` or `update.bat` (`.sh` on Mac/Linux).\r\n- **From v4.1.x or earlier**: see the [v4.2.0 release notes](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.0) as well.\r\n\r\n**Full Changelog**: https://github.com/abus-aikorea/voice-pro/compare/v4.2.0...v4.2.1\r\n"
+  "tarball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/tarball/v4.2.2",
+  "zipball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/zipball/v4.2.2",
+  "body": "# Voice-Pro v4.2.2\r\n\r\nA **security update**. Updating is recommended for everyone, especially on Mac and Linux.\r\n\r\n## 🔒 Security\r\n\r\n- File names and video titles are no longer passed through the system shell when Voice-Pro runs FFmpeg and Demucs.\r\n- Previously, on Mac/Linux, a specially crafted title (for example of a YouTube video) could run a command on your computer when the video was imported, separated or dubbed.\r\n- Thanks to [huntiezz](https://github.com/huntiezz) for the report and the fix ([#117](https://github.com/abus-aikorea/voice-pro/pull/117)).\r\n\r\n## 📀 Upgrade\r\n\r\n- `git pull` (or download **Source code (zip)** below), then run `start.bat` or `update.bat` (`.sh` on Mac/Linux).\r\n- **From v4.1.x or earlier**: see the [v4.2.0](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.0) and [v4.2.1](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.1) release notes as well.\r\n\r\n**Full Changelog**: https://github.com/abus-aikorea/voice-pro/compare/v4.2.1...v4.2.2\r\n"
 }
