@@ -14,11 +14,11 @@ x install voice-pro
 
 ## Code insight
 
-Total: **41,514** lines of code across **275** files in the top 5 languages.
+Total: **41,628** lines of code across **277** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,326 | 2,421 | 6,663 | 238 |
+| Python | 36,440 | 2,421 | 6,676 | 240 |
 | Json | 1,763 | 0 | 11 | 17 |
 | Css | 1,318 | 36 | 269 | 11 |
 | JavaScript | 433 | 73 | 97 | 5 |
@@ -32,27 +32,27 @@ Total: **41,514** lines of code across **275** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.2.1` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Latest**: `v4.2.2` (2026-12-29)
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 13,575 · **Forks**: 1,929 · **Open issues**: 66 · **Contributors**: 4
+- **Stars**: 13,578 · **Forks**: 1,930 · **Open issues**: 66 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 0 · **Open PRs**: 16 · **Closed issues**: 26 · **Open issues**: 40 · **Commits**: 150
+- **Releases**: 16 · **Merged PRs**: 1 · **Open PRs**: 5 · **Closed issues**: 26 · **Open issues**: 40 · **Commits**: 155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 0 | 1 | 0 | 0 | 23 |
-| last60d | 2026-10-29 | 4 | 0 | 1 | 0 | 0 | 23 |
-| 90d | 2026-09-29 | 4 | 0 | 1 | 0 | 3 | 23 |
-| last180d | 2026-07-01 | 5 | 0 | 8 | 0 | 3 | 36 |
-| 360d | 2026-01-02 | 5 | 0 | 14 | 2 | 18 | 36 |
-| last720d | 2025-01-07 | 15 | 0 | 16 | 5 | 31 | 82 |
+| 30d | 2026-11-29 | 5 | 1 | 1 | 0 | 0 | 27 |
+| last60d | 2026-10-30 | 5 | 1 | 1 | 0 | 0 | 27 |
+| 90d | 2026-09-30 | 5 | 1 | 1 | 0 | 3 | 27 |
+| last180d | 2026-07-02 | 6 | 1 | 4 | 0 | 3 | 40 |
+| 360d | 2026-01-03 | 6 | 1 | 5 | 2 | 18 | 40 |
+| last720d | 2025-01-08 | 16 | 1 | 5 | 5 | 30 | 87 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for voice-pro lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:13:10Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:34:05Z._
