@@ -37,22 +37,22 @@ Total: **41,628** lines of code across **277** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,582 · **Forks**: 1,931 · **Open issues**: 66 · **Contributors**: 5
+- **Stars**: 13,581 · **Forks**: 1,932 · **Open issues**: 66 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 1 · **Open PRs**: 6 · **Closed issues**: 26 · **Open issues**: 40 · **Commits**: 155
+- **Releases**: 16 · **Merged PRs**: 1 · **Open PRs**: 7 · **Closed issues**: 26 · **Open issues**: 40 · **Commits**: 155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 1 | 2 | 0 | 0 | 27 |
-| last60d | 2026-10-31 | 5 | 1 | 2 | 0 | 0 | 27 |
-| 90d | 2026-10-01 | 5 | 1 | 2 | 0 | 3 | 27 |
-| last180d | 2026-07-03 | 6 | 1 | 5 | 0 | 3 | 40 |
-| 360d | 2026-01-04 | 6 | 1 | 6 | 2 | 18 | 40 |
-| last720d | 2025-01-09 | 16 | 1 | 6 | 5 | 30 | 87 |
+| 30d | 2026-12-01 | 5 | 1 | 3 | 0 | 0 | 27 |
+| last60d | 2026-11-01 | 5 | 1 | 3 | 0 | 0 | 27 |
+| 90d | 2026-10-02 | 5 | 1 | 3 | 0 | 3 | 27 |
+| last180d | 2026-07-04 | 6 | 1 | 6 | 0 | 3 | 40 |
+| 360d | 2026-01-05 | 6 | 1 | 7 | 2 | 18 | 40 |
+| last720d | 2025-01-10 | 16 | 1 | 7 | 5 | 30 | 87 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for voice-pro lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:00:44Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:04:58Z._
