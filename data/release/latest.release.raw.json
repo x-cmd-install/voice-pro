@@ -40,5 +40,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/tarball/v4.2.2",
   "zipball_url": "https://api.github.com/repos/abus-aikorea/voice-pro/zipball/v4.2.2",
-  "body": "# Voice-Pro v4.2.2\r\n\r\nA **security update**. Updating is recommended for everyone, especially on Mac and Linux.\r\n\r\n## 🔒 Security\r\n\r\n- File names and video titles are no longer passed through the system shell when Voice-Pro runs FFmpeg and Demucs.\r\n- Previously, on Mac/Linux, a specially crafted title (for example of a YouTube video) could run a command on your computer when the video was imported, separated or dubbed.\r\n- Thanks to [huntiezz](https://github.com/huntiezz) for the report and the fix ([#117](https://github.com/abus-aikorea/voice-pro/pull/117)).\r\n\r\n## 📀 Upgrade\r\n\r\n- `git pull` (or download **Source code (zip)** below), then run `start.bat` or `update.bat` (`.sh` on Mac/Linux).\r\n- **From v4.1.x or earlier**: see the [v4.2.0](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.0) and [v4.2.1](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.1) release notes as well.\r\n\r\n**Full Changelog**: https://github.com/abus-aikorea/voice-pro/compare/v4.2.1...v4.2.2\r\n"
+  "body": "# Voice-Pro v4.2.2\r\n\r\nA **security update**. Updating is recommended for everyone, especially on Mac and Linux.\r\n\r\n## 🔒 Security\r\n\r\n- File names and video titles are no longer passed through the system shell when Voice-Pro runs FFmpeg and Demucs.\r\n- Previously, on Mac/Linux, a specially crafted title (for example of a YouTube video) could run a command on your computer when the video was imported, separated or dubbed.\r\n- Thanks to [huntiezz](https://github.com/huntiezz) for the report and the fix ([#117](https://github.com/abus-aikorea/voice-pro/pull/117)).\r\n\r\n## 📀 Upgrade\r\n\r\n- `git pull` (or download **Source code (zip)** below), then run `start.bat` or `update.bat` (`.sh` on Mac/Linux).\r\n- **From v4.1.x or earlier**: see the [v4.2.0](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.0) and [v4.2.1](https://github.com/abus-aikorea/voice-pro/releases/tag/v4.2.1) release notes as well.\r\n\r\n**Full Changelog**: https://github.com/abus-aikorea/voice-pro/compare/v4.2.1...v4.2.2\r\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/abus-aikorea/voice-pro/releases/501658597/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
