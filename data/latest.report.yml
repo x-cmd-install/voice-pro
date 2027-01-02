@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.2.2"
   latestRelease: "v4.2.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:28:32Z
+  collectedAt: 2027-01-02T07:02:52Z
 timeline:
   created: 2024-07-29
   lastCommit: 2026-12-29
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 13584
+  star: 13588
   watcher: 83
   fork: 1930
   release: 16
@@ -31,7 +31,7 @@ language:
 totalBytes: 1702878
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
     mergedPR: 1
     openPR: 3
@@ -39,7 +39,7 @@ recent:
     openIssue: 0
     commit: 27
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
     mergedPR: 1
     openPR: 3
@@ -47,7 +47,7 @@ recent:
     openIssue: 0
     commit: 27
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 5
     mergedPR: 1
     openPR: 3
@@ -55,7 +55,7 @@ recent:
     openIssue: 3
     commit: 27
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
     mergedPR: 1
     openPR: 6
@@ -63,7 +63,7 @@ recent:
     openIssue: 3
     commit: 40
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 6
     mergedPR: 1
     openPR: 7
@@ -71,7 +71,7 @@ recent:
     openIssue: 17
     commit: 40
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 16
     mergedPR: 1
     openPR: 7
@@ -87,7 +87,7 @@ total:
   commit: 155
 ---
 path: /home/runner/.x-repo/github.com/abus-aikorea/voice-pro
-collectedAt: 2027-01-01T07:28:36Z
+collectedAt: 2027-01-02T07:02:57Z
 loc:
   Python:
     code: 36440
